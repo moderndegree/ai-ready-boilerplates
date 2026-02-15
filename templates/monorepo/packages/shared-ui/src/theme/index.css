@@ -1,0 +1,8 @@
+/*
+ * Shared UI Styles Entry Point
+ * This file is imported by apps to get all the theme tokens and styles
+ */
+
+/* Theme tokens and brand overrides */
+@import "./tokens.css";
+@import "./brand-default.css";

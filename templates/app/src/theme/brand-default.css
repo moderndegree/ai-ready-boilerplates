@@ -1,0 +1,38 @@
+/*
+ * Brand: Default
+ *
+ * This is the default brand theme. It uses the base design tokens
+ * without any overrides — serving as the reference implementation.
+ *
+ * To create a new brand, copy this file and override the CSS custom
+ * properties below. Then import the new file in app.css instead.
+ *
+ * Usage in app.css:
+ *   @import "@/theme/brand-default.css";
+ */
+
+:root {
+  /* ─── Brand Identity ─── */
+  --brand-name: "Default";
+
+  /* ─── Primary Palette ─── */
+  /* Uses the base tokens from tokens.css without overrides */
+
+  /* ─── Component Overrides ─── */
+  /* Override these to customize specific UI elements */
+  --brand-header-bg: var(--background);
+  --brand-header-text: var(--foreground);
+  --brand-footer-bg: var(--muted);
+  --brand-footer-text: var(--muted-foreground);
+  --brand-sidebar-bg: var(--sidebar);
+  --brand-sidebar-text: var(--sidebar-foreground);
+}
+
+.dark {
+  --brand-header-bg: var(--background);
+  --brand-header-text: var(--foreground);
+  --brand-footer-bg: var(--muted);
+  --brand-footer-text: var(--muted-foreground);
+  --brand-sidebar-bg: var(--sidebar);
+  --brand-sidebar-text: var(--sidebar-foreground);
+}

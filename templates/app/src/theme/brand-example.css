@@ -1,0 +1,65 @@
+/*
+ * Brand: Example (Indigo/Teal)
+ *
+ * An example alternative brand theme that demonstrates how to
+ * override design tokens for a different visual identity.
+ *
+ * To use this brand, update app.css:
+ *   @import "@/theme/brand-example.css";    (instead of brand-default.css)
+ *
+ * This overrides the brand color tokens with an indigo/teal palette.
+ */
+
+@theme {
+  /* ─── Override Brand Colors ─── */
+  --color-brand-primary: oklch(0.5 0.22 280);
+  --color-brand-primary-light: oklch(0.66 0.16 280);
+  --color-brand-primary-dark: oklch(0.36 0.22 280);
+
+  --color-brand-secondary: oklch(0.68 0.15 180);
+  --color-brand-secondary-light: oklch(0.8 0.1 180);
+  --color-brand-secondary-dark: oklch(0.54 0.15 180);
+
+  --color-brand-accent: oklch(0.74 0.2 60);
+  --color-brand-accent-light: oklch(0.86 0.14 60);
+  --color-brand-accent-dark: oklch(0.6 0.2 60);
+}
+
+:root {
+  /* ─── Brand Identity ─── */
+  --brand-name: "Example";
+
+  /* ─── Indigo primary overrides ─── */
+  --primary: oklch(0.5 0.22 280);
+  --primary-foreground: oklch(0.985 0 0);
+
+  /* ─── Teal accent overrides ─── */
+  --accent: oklch(0.9 0.06 180);
+  --accent-foreground: oklch(0.3 0.1 180);
+
+  /* ─── Component Overrides ─── */
+  --brand-header-bg: oklch(0.5 0.22 280);
+  --brand-header-text: oklch(0.98 0 0);
+  --brand-footer-bg: oklch(0.94 0.02 280);
+  --brand-footer-text: oklch(0.36 0.12 280);
+  --brand-sidebar-bg: oklch(0.96 0.01 280);
+  --brand-sidebar-text: oklch(0.3 0.1 280);
+}
+
+.dark {
+  /* ─── Indigo primary overrides (dark mode) ─── */
+  --primary: oklch(0.72 0.18 280);
+  --primary-foreground: oklch(0.15 0.05 280);
+
+  /* ─── Teal accent overrides (dark mode) ─── */
+  --accent: oklch(0.3 0.08 180);
+  --accent-foreground: oklch(0.85 0.08 180);
+
+  /* ─── Component Overrides (dark mode) ─── */
+  --brand-header-bg: oklch(0.22 0.08 280);
+  --brand-header-text: oklch(0.92 0.04 280);
+  --brand-footer-bg: oklch(0.18 0.06 280);
+  --brand-footer-text: oklch(0.75 0.08 280);
+  --brand-sidebar-bg: oklch(0.2 0.06 280);
+  --brand-sidebar-text: oklch(0.85 0.06 280);
+}

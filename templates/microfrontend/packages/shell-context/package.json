@@ -1,0 +1,25 @@
+{
+	"name": "@repo/shell-context",
+	"version": "0.0.0",
+	"private": true,
+	"type": "module",
+	"exports": {
+		".": "./src/index.ts"
+	},
+	"scripts": {
+		"lint": "biome check .",
+		"format": "biome format --write .",
+		"typecheck": "tsc --noEmit"
+	},
+	"dependencies": {
+		"react": "catalog:"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "catalog:",
+		"@types/react": "catalog:",
+		"typescript": "catalog:"
+	},
+	"peerDependencies": {
+		"react": ">=19.0.0"
+	}
+}

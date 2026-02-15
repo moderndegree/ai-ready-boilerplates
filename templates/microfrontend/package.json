@@ -1,0 +1,33 @@
+{
+  "name": "@repo/monorepo",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@9.15.4",
+  "description": "pnpm monorepo template with React 19, Vite 7, TailwindCSS v4, shadcn/ui Base UI",
+  "scripts": {
+    "dev": "pnpm --filter @repo/web dev",
+    "build": "pnpm -r --filter './packages/*' build && pnpm --filter './apps/*' build",
+    "preview": "pnpm --filter @repo/web preview",
+    "lint": "pnpm -r exec biome check .",
+    "format": "pnpm -r exec biome format --write .",
+    "typecheck": "pnpm -r exec tsc --noEmit",
+    "test": "pnpm -r --filter './packages/*' --filter './apps/*' test",
+    "test:e2e": "pnpm --filter @repo/web test:e2e",
+    "prepare": "node -e \"if(process.env.CI !== 'true') process.exit(1)\" || husky",
+    "validate": "pnpm lint && pnpm typecheck && pnpm test --run && pnpm build"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "catalog:",
+    "husky": "catalog:",
+    "lint-staged": "catalog:",
+    "typescript": "catalog:"
+  },
+  "lint-staged": {
+    "*.{js,ts,tsx,json,css,md}": ["biome check --write --no-errors-on-unmatched"]
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=9.0.0"
+  }
+}

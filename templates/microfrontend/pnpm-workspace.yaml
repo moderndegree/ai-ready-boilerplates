@@ -1,0 +1,57 @@
+# pnpm Workspace Configuration
+# This file defines the monorepo structure and dependency catalogs.
+
+# Workspace packages
+packages:
+  - 'apps/*'
+  - 'packages/*'
+
+# Dependency Catalogs
+# Use catalog: in package.json to reference these versions
+catalog:
+  # Framework
+  react: ^19.2.4
+  react-dom: ^19.2.4
+  
+  # Build Tools
+  vite: ^7.1.7
+  '@vitejs/plugin-react': ^5.0.0
+  '@tailwindcss/vite': ^4.1.18
+  vite-tsconfig-paths: ^6.1.1
+  
+  # Module Federation
+  '@module-federation/vite': ^1.11.0
+  '@module-federation/enhanced': ^0.8.0
+  
+  # TypeScript
+  typescript: ^5.7.2
+  '@types/react': ^19.0.12
+  '@types/react-dom': ^19.0.5
+  '@types/node': ^22.10.9
+  
+  # Routing & State
+  react-router: ^7.5.1
+  '@tanstack/react-query': ^5.90.0
+  
+  # UI Components & Styling
+  tailwindcss: ^4.1.18
+  '@base-ui/react': ^1.2.0
+  class-variance-authority: ^0.7.1
+  tailwind-merge: ^2.6.0
+  clsx: ^2.1.1
+  lucide-react: ^0.469.0
+  
+  # Linting & Formatting
+  '@biomejs/biome': ^1.9.4
+  
+  # Testing
+  vitest: ^3.0.14
+  jsdom: ^26.0.0
+  '@testing-library/react': ^16.1.0
+  '@testing-library/jest-dom': ^6.6.5
+  '@testing-library/user-event': ^14.5.2
+  '@playwright/test': ^1.49.1
+  
+  # Git Hooks
+  husky: ^9.1.7
+  lint-staged: ^15.2.11
